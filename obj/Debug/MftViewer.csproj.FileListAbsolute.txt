@@ -1,0 +1,7 @@
+C:\Users\Володя\Documents\Проект по умолчанию\MftViewer\obj\Debug\MftViewer.csproj.AssemblyReference.cache
+C:\Users\Володя\Documents\Проект по умолчанию\MftViewer\obj\Debug\MftViewer.csproj.CoreCompileInputs.cache
+C:\Users\Володя\Documents\Проект по умолчанию\MftViewer\bin\Debug\MftViewer.exe.config
+C:\Users\Володя\Documents\Проект по умолчанию\MftViewer\bin\Debug\MftViewer.exe
+C:\Users\Володя\Documents\Проект по умолчанию\MftViewer\bin\Debug\MftViewer.pdb
+C:\Users\Володя\Documents\Проект по умолчанию\MftViewer\obj\Debug\MftViewer.exe
+C:\Users\Володя\Documents\Проект по умолчанию\MftViewer\obj\Debug\MftViewer.pdb
